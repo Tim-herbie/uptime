@@ -4,14 +4,14 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "up",
+    "status": "down",
     "uptime": "96.00%",
-    "uptimeDay": "96.21%",
-    "uptimeWeek": "90.32%",
-    "uptimeMonth": "73.91%",
+    "uptimeDay": "96.52%",
+    "uptimeWeek": "90.36%",
+    "uptimeMonth": "73.92%",
     "uptimeYear": "96.27%",
     "time": 829,
-    "timeDay": 316,
+    "timeDay": 308,
     "timeWeek": 370,
     "timeMonth": 427,
     "timeYear": 789,
@@ -58,7 +58,7 @@
       "2026-12-03": 95,
       "2026-12-05": 46,
       "2026-12-06": 18,
-      "2026-12-07": 37
+      "2026-12-07": 32
     }
   },
   {
@@ -118,7 +118,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/saturn-filmfreunde.de.ico",
     "slug": "saturn-filmfreunde",
     "status": "up",
-    "uptime": "92.64%",
+    "uptime": "92.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "59.05%",
