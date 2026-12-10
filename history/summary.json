@@ -4,9 +4,9 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "up",
+    "status": "down",
     "uptime": "96.00%",
-    "uptimeDay": "93.16%",
+    "uptimeDay": "93.12%",
     "uptimeWeek": "96.72%",
     "uptimeMonth": "73.61%",
     "uptimeYear": "96.25%",
@@ -71,9 +71,9 @@
     "slug": "keycloak",
     "status": "up",
     "uptime": "96.77%",
-    "uptimeDay": "99.58%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "68.43%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "68.44%",
     "uptimeYear": "96.34%",
     "time": 1298,
     "timeDay": 805,
@@ -112,8 +112,7 @@
       "2026-11-17": 364,
       "2026-12-01": 58,
       "2026-11-30": 721,
-      "2026-12-03": 24,
-      "2026-12-10": 6
+      "2026-12-03": 24
     }
   },
   {
