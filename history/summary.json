@@ -4,15 +4,15 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "up",
+    "status": "down",
     "uptime": "96.00%",
-    "uptimeDay": "96.29%",
-    "uptimeWeek": "96.41%",
-    "uptimeMonth": "73.25%",
+    "uptimeDay": "96.80%",
+    "uptimeWeek": "96.48%",
+    "uptimeMonth": "73.27%",
     "uptimeYear": "96.22%",
     "time": 738,
     "timeDay": 269,
-    "timeWeek": 293,
+    "timeWeek": 292,
     "timeMonth": 348,
     "timeYear": 690,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
       "2026-12-09": 39,
       "2026-12-10": 129,
       "2026-12-11": 35,
-      "2026-12-12": 54
+      "2026-12-12": 46
     }
   },
   {
@@ -79,7 +79,7 @@
     "uptimeYear": "96.34%",
     "time": 1294,
     "timeDay": 883,
-    "timeWeek": 756,
+    "timeWeek": 751,
     "timeMonth": 1384,
     "timeYear": 1380,
     "dailyMinutesDown": {
