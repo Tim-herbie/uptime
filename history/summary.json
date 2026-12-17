@@ -6,9 +6,9 @@
     "slug": "opencloud",
     "status": "up",
     "uptime": "96.00%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "95.59%",
-    "uptimeMonth": "72.73%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "95.65%",
+    "uptimeMonth": "72.74%",
     "uptimeYear": "96.18%",
     "time": 687,
     "timeDay": 261,
@@ -66,8 +66,7 @@
       "2026-12-12": 81,
       "2026-12-13": 71,
       "2026-12-14": 80,
-      "2026-12-15": 45,
-      "2026-12-16": 6
+      "2026-12-15": 45
     }
   },
   {
@@ -130,7 +129,7 @@
     "uptime": "92.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "67.76%",
+    "uptimeMonth": "67.83%",
     "uptimeYear": "92.50%",
     "time": 1836,
     "timeDay": 447,
