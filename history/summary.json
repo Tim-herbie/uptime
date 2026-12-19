@@ -4,16 +4,16 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "up",
+    "status": "down",
     "uptime": "96.02%",
-    "uptimeDay": "98.55%",
-    "uptimeWeek": "97.05%",
-    "uptimeMonth": "72.69%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "97.10%",
+    "uptimeMonth": "72.70%",
     "uptimeYear": "96.18%",
-    "time": 662,
-    "timeDay": 247,
+    "time": 661,
+    "timeDay": 239,
     "timeWeek": 278,
-    "timeMonth": 316,
+    "timeMonth": 315,
     "timeYear": 620,
     "dailyMinutesDown": {
       "2025-12-23": 59,
@@ -67,7 +67,7 @@
       "2026-12-14": 80,
       "2026-12-15": 45,
       "2026-12-18": 16,
-      "2026-12-19": 5
+      "2026-12-19": 0
     }
   },
   {
@@ -77,14 +77,14 @@
     "slug": "keycloak",
     "status": "up",
     "uptime": "96.82%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "72.92%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "73.14%",
     "uptimeYear": "96.34%",
     "time": 1289,
     "timeDay": 741,
     "timeWeek": 783,
-    "timeMonth": 990,
+    "timeMonth": 895,
     "timeYear": 1365,
     "dailyMinutesDown": {
       "2025-12-23": 58,
@@ -117,8 +117,7 @@
       "2026-11-17": 364,
       "2026-12-01": 58,
       "2026-11-30": 721,
-      "2026-12-03": 24,
-      "2026-12-19": 4
+      "2026-12-03": 24
     }
   },
   {
@@ -130,12 +129,12 @@
     "uptime": "92.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "74.76%",
+    "uptimeMonth": "74.98%",
     "uptimeYear": "92.50%",
     "time": 1831,
     "timeDay": 443,
     "timeWeek": 553,
-    "timeMonth": 2546,
+    "timeMonth": 2439,
     "timeYear": 1805,
     "dailyMinutesDown": {
       "2025-12-23": 127,
@@ -204,7 +203,7 @@
     "time": 1254,
     "timeDay": 413,
     "timeWeek": 312,
-    "timeMonth": 3129,
+    "timeMonth": 3195,
     "timeYear": 1271,
     "dailyMinutesDown": {
       "2025-12-23": 58,
@@ -244,7 +243,7 @@
     "time": 1270,
     "timeDay": 358,
     "timeWeek": 311,
-    "timeMonth": 3186,
+    "timeMonth": 3250,
     "timeYear": 1270,
     "dailyMinutesDown": {
       "2026-07-30": 39,
