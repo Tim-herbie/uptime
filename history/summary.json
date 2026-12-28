@@ -4,17 +4,17 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "down",
+    "status": "up",
     "uptime": "96.07%",
-    "uptimeDay": "98.47%",
-    "uptimeWeek": "98.64%",
-    "uptimeMonth": "96.16%",
+    "uptimeDay": "98.20%",
+    "uptimeWeek": "98.61%",
+    "uptimeMonth": "96.15%",
     "uptimeYear": "96.64%",
     "time": 601,
-    "timeDay": 287,
+    "timeDay": 285,
     "timeWeek": 265,
     "timeMonth": 296,
-    "timeYear": 529,
+    "timeYear": 528,
     "dailyMinutesDown": {
       "2025-12-29": 57,
       "2025-12-30": 626,
@@ -68,7 +68,7 @@
       "2026-12-23": 17,
       "2026-12-25": 34,
       "2026-12-27": 46,
-      "2026-12-28": 22
+      "2026-12-28": 26
     }
   },
   {
@@ -76,17 +76,17 @@
     "url": "https://keycloak.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/keycloak.timherbert.de.ico",
     "slug": "keycloak",
-    "status": "down",
+    "status": "up",
     "uptime": "96.88%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "98.16%",
     "uptimeYear": "96.37%",
-    "time": 1279,
-    "timeDay": 456,
-    "timeWeek": 608,
-    "timeMonth": 775,
-    "timeYear": 1334,
+    "time": 1278,
+    "timeDay": 543,
+    "timeWeek": 610,
+    "timeMonth": 772,
+    "timeYear": 1333,
     "dailyMinutesDown": {
       "2026-01-08": 40,
       "2026-01-07": 0,
@@ -117,7 +117,7 @@
       "2026-12-01": 58,
       "2026-11-30": 721,
       "2026-12-03": 24,
-      "2026-12-28": 0
+      "2026-12-28": 4
     }
   },
   {
