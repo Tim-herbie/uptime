@@ -76,17 +76,17 @@
     "url": "https://keycloak.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/keycloak.timherbert.de.ico",
     "slug": "keycloak",
-    "status": "down",
+    "status": "up",
     "uptime": "96.89%",
-    "uptimeDay": "98.93%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "98.13%",
-    "uptimeYear": "96.37%",
-    "time": 1276,
-    "timeDay": 527,
-    "timeWeek": 580,
-    "timeMonth": 741,
-    "timeYear": 1327,
+    "uptimeDay": "98.46%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "98.11%",
+    "uptimeYear": "96.36%",
+    "time": 1275,
+    "timeDay": 660,
+    "timeWeek": 600,
+    "timeMonth": 744,
+    "timeYear": 1326,
     "dailyMinutesDown": {
       "2026-01-08": 40,
       "2026-01-07": 0,
@@ -117,7 +117,7 @@
       "2026-12-01": 58,
       "2026-11-30": 721,
       "2026-12-03": 24,
-      "2026-12-29": 15
+      "2026-12-29": 22
     }
   },
   {
