@@ -4,15 +4,15 @@
     "url": "https://opencloud.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/opencloud.timherbert.de.ico",
     "slug": "opencloud",
-    "status": "up",
+    "status": "down",
     "uptime": "96.08%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "98.36%",
-    "uptimeMonth": "96.70%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "98.40%",
+    "uptimeMonth": "96.77%",
     "uptimeYear": "96.80%",
     "time": 578,
     "timeDay": 274,
-    "timeWeek": 272,
+    "timeWeek": 273,
     "timeMonth": 292,
     "timeYear": 510,
     "dailyMinutesDown": {
@@ -69,7 +69,7 @@
       "2026-12-28": 21,
       "2026-12-29": 33,
       "2026-12-30": 26,
-      "2026-12-31": 5
+      "2026-12-31": 1
     }
   },
   {
@@ -77,13 +77,13 @@
     "url": "https://keycloak.timherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/keycloak.timherbert.de.ico",
     "slug": "keycloak",
-    "status": "up",
+    "status": "down",
     "uptime": "96.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "98.81%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "98.87%",
     "uptimeYear": "96.37%",
-    "time": 1273,
+    "time": 1274,
     "timeDay": 513,
     "timeWeek": 556,
     "timeMonth": 727,
@@ -118,7 +118,8 @@
       "2026-12-01": 58,
       "2026-11-30": 721,
       "2026-12-03": 24,
-      "2026-12-29": 15
+      "2026-12-29": 15,
+      "2026-12-31": 1
     }
   },
   {
@@ -126,17 +127,17 @@
     "url": "https://saturn-filmfreunde.de",
     "icon": "https://icons.duckduckgo.com/ip3/saturn-filmfreunde.de.ico",
     "slug": "saturn-filmfreunde",
-    "status": "up",
+    "status": "down",
     "uptime": "92.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "92.80%",
-    "time": 1812,
-    "timeDay": 543,
-    "timeWeek": 493,
-    "timeMonth": 515,
-    "timeYear": 1638,
+    "time": 1809,
+    "timeDay": 333,
+    "timeWeek": 447,
+    "timeMonth": 502,
+    "timeYear": 1635,
     "dailyMinutesDown": {
       "2026-01-01": 19,
       "2026-02-06": 20,
@@ -191,17 +192,17 @@
     "url": "https://bernd-herbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/bernd-herbert.de.ico",
     "slug": "bernd-herbert",
-    "status": "up",
+    "status": "down",
     "uptime": "97.71%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.24%",
-    "time": 1237,
-    "timeDay": 338,
-    "timeWeek": 241,
-    "timeMonth": 277,
-    "timeYear": 1198,
+    "time": 1235,
+    "timeDay": 223,
+    "timeWeek": 224,
+    "timeMonth": 272,
+    "timeYear": 1195,
     "dailyMinutesDown": {
       "2026-02-06": 20,
       "2026-02-20": 523,
@@ -220,7 +221,8 @@
       "2026-11-22": 1440,
       "2026-11-21": 1440,
       "2026-11-20": 1440,
-      "2026-11-19": 665
+      "2026-11-19": 665,
+      "2026-12-31": 0
     }
   },
   {
@@ -228,17 +230,17 @@
     "url": "https://berndherbert.de",
     "icon": "https://icons.duckduckgo.com/ip3/berndherbert.de.ico",
     "slug": "bernd-herbert2",
-    "status": "up",
+    "status": "down",
     "uptime": "96.61%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.61%",
-    "time": 1220,
-    "timeDay": 347,
-    "timeWeek": 215,
-    "timeMonth": 284,
-    "timeYear": 1220,
+    "time": 1216,
+    "timeDay": 227,
+    "timeWeek": 202,
+    "timeMonth": 279,
+    "timeYear": 1216,
     "dailyMinutesDown": {
       "2026-07-30": 39,
       "2026-09-04": 649,
@@ -250,7 +252,8 @@
       "2026-11-22": 1440,
       "2026-11-21": 1440,
       "2026-11-20": 1440,
-      "2026-11-19": 663
+      "2026-11-19": 663,
+      "2026-12-31": 0
     }
   }
 ]
